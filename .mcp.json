@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rawchanderi": {
+      "type": "http",
+      "url": "https://rawchanderi.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RAWCHANDERI_MCP_KEY}"
+      }
+    }
+  }
+}

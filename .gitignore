@@ -1,0 +1,17 @@
+# secrets and data never go into git
+server/.env
+server/.env.local
+*.tmp
+server/*.db
+server/*.db-shm
+server/*.db-wal
+
+# made by tools, rebuilt when needed
+node_modules/
+server/catalog.js
+server/product.html
+.firebase/
+*.log
+
+# this computer's own Claude Code settings
+.claude/settings.local.json
